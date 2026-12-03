@@ -31,3 +31,16 @@ digunakan untuk analisis lebih lanjut.
 Dataset final disimpan dalam folder `data/processed/` dengan nama:
 
 `IMDB-Movie-Data_Cleaned_Final.csv`
+
+## Analisis Data IMDb (Tugas 3)
+
+Analisis dilakukan menggunakan Python dan Pandas terhadap dataset IMDb yang telah dibersihkan.
+
+Tahap menganalisisnya :
+Persiapan dan pembacaan dataset.
+
+a. Pemetaan kolom berdasarkan waktu, angka, kategori, dan identitas.
+b. Pembuatan kolom turunan.
+c. Perhitungan KPI.
+d. Pengelompokan data berdasarkan genre.
+e. Analisis tren tahunan dan peringkat film.
