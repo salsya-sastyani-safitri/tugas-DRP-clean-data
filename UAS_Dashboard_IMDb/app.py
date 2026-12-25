@@ -24,7 +24,7 @@ st.set_page_config(
 @st.cache_data
 def load_data():
     df = pd.read_csv(
-        "data/IMDB-Movie-Data_Cleaned_Final.csv"
+        "UAS_Dashboard_IMDb/data/IMDB-Movie-Data_Cleaned_Final.csv"
     )
 
     df.columns = df.columns.str.strip()
