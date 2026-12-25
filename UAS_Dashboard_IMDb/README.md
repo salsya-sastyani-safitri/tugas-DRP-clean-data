@@ -3,6 +3,14 @@
 ## Deskripsi Proyek
 Proyek ini merupakan dashboard interaktif berbasis Python dan Streamlit untuk menganalisis IMDb Movie Dataset. Dashboard menyajikan ringkasan statistik, analisis genre film, tren jumlah film berdasarkan tahun, serta hubungan antara rating, revenue, dan jumlah votes.
 
+## Link Dashboard
+
+Dashboard interaktif dapat diakses melalui tautan berikut:
+
+[IMDb Movie Analytics Dashboard](https://tugas-drp-clean-data-rkpfsvtnzqb59jqkf9aqdy.streamlit.app/)
+
+Dashboard dibuat menggunakan Python dan Streamlit serta dapat diakses secara online.
+
 ## Struktur Folder
 - `app.py` : kode utama aplikasi Streamlit.
 - `requirements.txt` : daftar library Python yang dibutuhkan.
